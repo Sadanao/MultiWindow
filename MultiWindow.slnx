@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MultiWindow/MultiWindow.vcxproj" Id="a3882b8b-ac40-41e6-ba68-e3a9e9f41134" />
+</Solution>
