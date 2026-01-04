@@ -1,0 +1,2 @@
+# MultiWindow
+ダイアログリソース差替え機能付きCDialogInterface仕様のマルチダイアログテストプログラム
